@@ -1,0 +1,91 @@
+{
+  "reviewed": "2026-12-08",
+  "projects": [
+    {
+      "id": "expenses",
+      "name": "Track Expenses",
+      "repo": "https://github.com/NirojG/Track-expenses-app/tree/development",
+      "demo": "/demos/expenses/",
+      "status": "prepared and locally verified",
+      "verification": "Actual Expo SDK 58 web export at /demos/expenses with eight routes. TypeScript, ESLint, and all 13 model/parser/repository/summary tests passed. Top-level browser smoke passed initial SQLite opening, natural-language synthetic expense review/save, correct €35 dashboard totals, persistence after reload, history/category filtering and confirmed deletion/cleanup. Scanning and voice remain labelled previews; no backend or real records shipped."
+    },
+    {
+      "id": "fincare",
+      "name": "FinCare",
+      "repo": "https://github.com/Momo-Junction/FinCare",
+      "live": "https://fin-care-lyart.vercel.app/",
+      "status": "live interface verified",
+      "description": "A team project exploring regional cancer-care screening and follow-up evidence in Finland, with source-linked comparisons and read-only AI tools.",
+      "verification": "Public interface loaded in the browser, including Helsinki screening brief, regional chart, pathway controls and evidence coverage. No AI request or clinical recommendation was generated during this review."
+    },
+    {
+      "id": "cutoff",
+      "name": "CutOff Rehearse",
+      "repo": "https://github.com/Team-NSI/Cutoff",
+      "live": "https://cutoff-rehearse.vercel.app/",
+      "status": "live frontend verified; backend data readiness not established",
+      "verification": "Public 3D Earth introduction rendered and Explore Rehearsal opened the workspace. The workspace still showed Checking available studies during the bounded observation; no claim that every backend workflow was available."
+    },
+    {
+      "id": "hallucination",
+      "name": "Fight Hallucination",
+      "repo": "https://github.com/NirojG/Fight-AI-hallucinations",
+      "demo": "/demos/fight-hallucination/",
+      "status": "prepared and locally verified",
+      "verification": "Actual inspect/recovery source modules copied from commit 3ac79ae50b4607730424031bd49224c28cc72d2d. Synthetic example returned four expected signals in the browser and generated an editable recovery prompt. No model or remote API calls."
+    },
+    {
+      "id": "anyfind",
+      "name": "AnyFind",
+      "repo": "https://github.com/NirojG/AnyFind-Desktop",
+      "status": "native desktop app; source and screenshots",
+      "image": "assets/projects/anyfind-search.png",
+      "images": [
+        "assets/projects/anyfind-search.png",
+        "assets/projects/anyfind-dark-mode.png"
+      ],
+      "verification": "Existing published sample-data screenshots inspected visually and copied unchanged. No fabricated browser version was created.",
+      "preview": "/previews/anyfind.html"
+    },
+    {
+      "id": "talentmatch",
+      "name": "RecruitiFi / TalentMatch",
+      "repo": "https://github.com/Momo-Junction/RecruitiFi",
+      "status": "local FastAPI/PostgreSQL application; public demo not established",
+      "image": "assets/projects/recruitifi-landing.png",
+      "images": [
+        "assets/projects/recruitifi-landing.png",
+        "assets/projects/recruitifi-discovery.png"
+      ],
+      "verification": "Existing local fictional-demo screenshots inspected visually and copied unchanged. Local source requires a running backend; no real user database or private runtime was copied.",
+      "preview": "/previews/recruitifi.html"
+    },
+    {
+      "id": "scheduler",
+      "name": "Scheduler",
+      "repo": "https://github.com/NirojG/Scheduler",
+      "status": "source ready; public hosting not configured",
+      "verification": "CPANEL.md explicitly states the exact domain and credentials are not configured. Requires separate MySQL database, private directory, supported PHP, SMTP and queued-mail cron before a real public app can be announced."
+    },
+    {
+      "id": "driveframe",
+      "name": "DriveFrame",
+      "status": "no showcase-ready source",
+      "verification": "The local folder contained only .git and __pycache__; no working app or meaningful demo could be established."
+    },
+    {
+      "id": "unify-collector",
+      "name": "Unify Jobs collection pipeline",
+      "status": "supporting system of Unify",
+      "verification": "Junction 2026 - Dev contains the scraper/export/cPanel package pipeline and dashboard.png. It is not independently presented as a second live product. Raw collection databases, private configuration and uploader credentials were not copied."
+    },
+    {
+      "id": "unify-preview",
+      "name": "Unify static website preview",
+      "preview": "/demos/unify-preview/",
+      "live": "https://unify.nirojgautam.com.np/",
+      "status": "actual landing preview prepared; live application opens separately",
+      "verification": "Actual generated public landing HTML and original CSS/logo/icons copied. Script tags/event handlers removed, all anchors open official live URLs in new tabs. No backend/API/private config copied. Static asset and safe-anchor checks passed; final browser render belongs to parent because subagent browser surfaces are currently unavailable."
+    }
+  ]
+}

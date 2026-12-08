@@ -145,6 +145,10 @@ function executePortfolioTool(string $name, array $args, array $context, array &
         $demos = array_values(array_filter($context['liveDemos'] ?? [], static fn(array $demo): bool => ($demo['id'] ?? '') === $project['id']));
         if ($name === 'read_project') {
             if (isset($project['evidence'])) { $project['project_notes'] = $project['evidence']; unset($project['evidence']); }
+            foreach ($demos as $demo) {
+                $url = publicPortfolioUrl($demo['url'] ?? '');
+                if ($url !== null && count($actions) < 6) $actions[] = ['type' => 'open', 'url' => $url, 'label' => $demo['name'] . ': ' . ($demo['type'] ?? 'Open project')];
+            }
             return ['project' => $project, 'live_demos' => $demos, 'reviewed' => $context['reviewed'] ?? null];
         }
         $links = [];

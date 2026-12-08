@@ -26,6 +26,7 @@ check(count($overview['showcase_entries']) === count($context['liveDemos']), 'Co
 $cv = executePortfolioTool('read_background', ['topic' => 'cv'], $context, $actions);
 check($cv['cv'] === $context['cvText'], 'CV tool must use the current public CV text.');
 $maintenance = executePortfolioTool('read_project', ['project_id' => 'maintenance'], $context, $actions);
+check(count(array_filter($actions, fn(array $a): bool => ($a['type'] ?? '') === 'open' && ($a['url'] ?? '') === 'https://exercise-5-web-ml-ai-niroj-104.2.rahtiapp.fi/')) > 0, 'Reading a project must expose its exact current demo action.');
 check(strpos($maintenance['project']['repo'], 'MLnAISWDevelopment-SOF019AS3AE-3001/') !== false, 'Preserve the actual team repository.');
 check(!isset($maintenance['project']['evidence']) && isset($maintenance['project']['project_notes']), 'Use natural project-note labels.');
 $bad = "Evidence\n| Project | URL |\n|---|---|\n| ML | https://github.com/NirojG/predictive-maintenance |\nMachine-Condition-Prediction (MCP) model. [Fake](https://unknown.example/private) [Track](/demos/expenses/)";

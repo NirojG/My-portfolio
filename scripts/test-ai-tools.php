@@ -34,4 +34,10 @@ check(strpos($clean, 'predictive-maintenance') === false && strpos($clean, 'unkn
 check(stripos($clean, 'evidence') === false && strpos($clean, '|') === false, 'No evidence headings or raw tables.');
 check(strpos($clean, 'Model Context Protocol') !== false, 'Correct the observed wrong MCP expansion.');
 check(strpos($clean, '[Track](/demos/expenses/)') !== false, 'Retain the approved relative demo link.');
+$markup = '[Track Expenses: Interactive web demo](/demos/expenses/) <details><summary>Show demo button</summary><button onclick="window.open(\'/demos/expenses/\',\'_blank\')">Open Track Expenses Demo</button></details><script>alert("bad")</script> Develops the Model Context Protocol.';
+$cleanMarkup = cleanPortfolioReply($markup, $context);
+check(strpos($cleanMarkup, '[Track Expenses: Interactive web demo](/demos/expenses/)') !== false, 'Retain relative Markdown labels with spaces and colons.');
+check(!preg_match('/<\/?(?:details|summary|button|script)\b|onclick|window\.open|alert\(/i', $cleanMarkup), 'Remove generated markup and control code.');
+check(strpos($cleanMarkup, 'Open Track Expenses Demo') !== false, 'Keep harmless explanatory label text.');
+check(strpos($cleanMarkup, 'implements agent and MCP tool integration') !== false, 'Describe MCP integration rather than protocol authorship.');
 echo 'Passed: full demo catalog, current CV/skills, combined overview, ML team source, exact URLs, table cleanup and MCP terminology.' . PHP_EOL;

@@ -225,6 +225,7 @@ function logProviderFailure(string $directory, int $status, int $curlError, floa
     @chmod($path, 0600);
 }
 function cleanPortfolioReply(string $reply, array $context): string {
+    $reply = html_entity_decode($reply, ENT_QUOTES | ENT_HTML5, 'UTF-8');
     $approved = [];
     $normal = static function (string $url): string {
         $url = rtrim($url, '/');
@@ -244,6 +245,15 @@ function cleanPortfolioReply(string $reply, array $context): string {
         $url = publicPortfolioUrl($m[1]);
         return $url !== null && isset($approved[$normal($url)]) ? '[Open demo](' . $approved[$normal($url)] . ')' : 'the project catalog';
     }, $reply);
+    // Replies describe available actions; application code creates the actual controls.
+    $reply = preg_replace('~<(https://[^\s<>]+)>~', '$1', $reply);
+    $reply = preg_replace('~<(script|style|iframe|object|embed)\b[^>]*>.*?</\1\s*>~is', '', $reply);
+    $reply = preg_replace_callback('~```(?:html|javascript|js)?\s*\n(.*?)```~is', static function (array $m): string {
+        return preg_match('~<(?:details|button|script)\b|onclick\s*=|window\.open\s*\(~i', $m[1]) ? '' : $m[0];
+    }, $reply);
+    $reply = preg_replace('~</?(?:details|summary|button|div|p|br|h[1-6]|li|ul|ol)\b[^>]*>~i', "\n", $reply);
+    $reply = strip_tags($reply);
+    $reply = preg_replace('/\n{3,}/', "\n\n", $reply);
     // Unknown links are not made clickable. The model cannot invent a repository URL.
     $reply = preg_replace_callback('~\[([^\]\n]+)\]\((https://[^\s<>"\)]+|/[^\s<>"\)]+)\)~', static function (array $m) use ($approved, $normal): string {
         return isset($approved[$normal($m[2])]) ? '[' . $m[1] . '](' . $approved[$normal($m[2])] . ')' : $m[1];
@@ -265,6 +275,7 @@ function cleanPortfolioReply(string $reply, array $context): string {
     $reply = implode("\n", $lines);
     $reply = preg_replace('/Machine[- ]Condition[- ]Prediction\s*\(MCP\)/i', 'Model Context Protocol (MCP)', $reply);
     $reply = preg_replace('/\bMCP model\b/i', 'MCP tool layer', $reply);
+    $reply = preg_replace('/\bdevelops?\s+(?:the\s+)?Model Context Protocol\b/i', 'implements agent and MCP tool integration', $reply);
     $reply = preg_replace('/\bevidence-based\b/i', 'documented', $reply);
     return trim(preg_replace('/\bevidence\b/i', 'project notes', $reply));
 }
@@ -298,6 +309,7 @@ $system .= "\nMANDATORY ACCURACY AND FORMAT RULES: MCP means Model Context Proto
 $statusIndex = array_map(static fn(array $demo): array => array_intersect_key($demo, array_flip(['id', 'name', 'type', 'url', 'preview'])), $context['liveDemos'] ?? []);
 $system .= "\nFor a combined question about live projects plus cybersecurity/ML/background, call read_background overview once. It contains all these facts together. Avoid redundant extra lookups unless more detail is genuinely required.\nCURRENT SHOWCASE STATUS (exact IDs, types and URLs): " . json_encode($statusIndex, JSON_UNESCAPED_SLASHES);
 $system .= "\nDescribe cybersecurity as developing skills, authorized labs and coursework unless a record explicitly states professional work. AI safety practice is not a claim of academic research. Missing information is not proof that a certification or experience does not exist: say it is not listed rather than claiming Niroj has none. For combined questions, give a short live-project list followed by two brief paragraphs for cybersecurity and ML. Keep total response under 220 words. Format same-site demo links as Markdown links with their supplied /demos/... path.\n";
+$system .= "\nOUTPUT RULE: Never write HTML, details/summary/button elements, onclick handlers, JavaScript, or code for a demo button. The website itself displays the validated action buttons returned by tools. Just give a normal Markdown link or mention the button below. When describing Niroj's MCP role, say agent and MCP tool integration: he implements an integration using Model Context Protocol; he does not develop or own the protocol itself.\n";
 array_unshift($messages, ['role' => 'system', 'content' => $system]);
 $messages[] = ['role' => 'user', 'content' => $message];
 $tools = portfolioTools();

@@ -1,0 +1,438 @@
+{
+  "reviewed": "2026-12-08",
+  "name": "Niroj Gautam",
+  "location": "Helsinki, Finland",
+  "introduction": "Information Technology at Haaga-Helia UAS. Focus areas: software development, ML & AI software development, ICT infrastructure and cybersecurity. Open to software, AI and IT opportunities.",
+  "experience": "Origami Technology, July 2020–December 2024: project coordination, digital marketing and IT helpdesk. September 2026: member of Team OneMind, first place at the Maria 01 AI Solution Sprint, building a voice/chat assistant concept for Rollyy. These biographical details come from the original portfolio.",
+  "education": "Haaga-Helia Information Technology studies, January 2025–present. Earlier diplomas in IT and Networking Technology Management in New Zealand.",
+  "contact": "Email: gautamniroj28@gmail.com. GitHub: https://github.com/NirojG. LinkedIn: https://fi.linkedin.com/in/nirojgautam. CV: /NG_CV.pdf.",
+  "skills": {
+    "software": [
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "React Native",
+      "PHP",
+      "Java",
+      "SQL"
+    ],
+    "ai": [
+      "ML & AI software development",
+      "FastAPI",
+      "MCP",
+      "LLM APIs",
+      "MLflow and Kubeflow coursework"
+    ],
+    "infrastructure": [
+      "Linux",
+      "AWS",
+      "Docker",
+      "OpenShift / CSC Rahti",
+      "cPanel",
+      "Bash",
+      "PowerShell"
+    ],
+    "cybersecurity": [
+      "Kali Linux",
+      "Authorized security labs",
+      "Network security",
+      "System hardening",
+      "Vulnerability assessment",
+      "AI safety"
+    ]
+  },
+  "cvText": "NIROJ GAUTAM\r\nSOFTWARE DEVELOPMENT | ML & AI SOFTWARE DEVELOPMENT\r\nICT INFRASTRUCTURE | CYBERSECURITY\r\nHelsinki, Finland | +358 41 367 6867\r\ngautamniroj28@gmail.com\r\nnirojgautam.com.np | GitHub: NirojG | LinkedIn: nirojgautam\r\nPROFILE\r\nI develop web and mobile applications, connect AI agents to tools and model APIs, and work with the infrastructure that\r\nsupports them. My background includes IT support and project coordination, alongside current Information Technology\r\nstudies at Haaga-Helia. I practise network security, system hardening and vulnerability assessment in authorized labs, and\r\nam developing these skills further as AI changes security work. Open to software development, ML/AI, ICT infrastructure\r\nand cybersecurity opportunities.\r\nTECHNICAL SKILLS\r\nSoftware: Python, JavaScript, TypeScript, React, React Native, PHP, Java, HTML/CSS and SQL.\r\nAI & ML applications: LLM API integration, agent workflows, MCP tools, FastAPI; MLflow and Kubeflow coursework.\r\nInfrastructure: Linux, AWS, Docker, OpenShift/CSC Rahti, cPanel, WHM, Bash and PowerShell.\r\nCybersecurity: Kali Linux, network security, system hardening and vulnerability assessment; defensive and offensive\r\npractice in authorized labs.\r\nData: MySQL, SQLite, relational databases and SQL Server Management Studio (SSMS).\r\nEngineering workflow: Git/GitHub, API integration, input validation, testing, troubleshooting and deployment\r\ndocumentation.\r\nMY PROJECTS\r\nUnify | Application development & deployment\r\nBuilt and deployed a mobile-friendly platform combining jobs, community services, accounts and private messaging.\r\nImplemented an AI assistant that retrieves selected public jobs and community posts with source links, while keeping\r\nprivate messages outside AI context.\r\nJavaScript | PHP | MySQL | LLM APIs | unify.nirojgautam.com.np\r\nPredictive Maintenance AI Assistant | Agent & MCP development | team project\r\nImplemented the AI agent and MCP integration in an end-to-end predictive-maintenance system. The team pipeline spans\r\nGradient Boosting model training, MLflow/Kubeflow experiments, FastAPI inference and deployment on CSC\r\nRahti/OpenShift. I built multi-turn measurement collection, input validation, model-tool calls and maintenance-priority\r\nexplanations from model results, working with ML/backend and frontend teammates. The synthetic AI4I dataset is used for\r\neducational purposes.\r\nPython | scikit-learn | MLflow | Kubeflow | FastAPI | MCP | Docker | OpenShift / CSC Rahti | Open app (login required)\r\nCutOff Rehearse | Frontend & interaction development | Team NSI\r\nBuilt crisis-response desk and municipality rehearsal screens, and improved mobile panels and touch navigation for a\r\nCASSINI Hackathon project. Connected frontend workflows to the team's geospatial backend and made hypothetical\r\nscenarios visibly distinct from observed events.\r\nReact | TypeScript | Vite | Cesium | FastAPI integration | Open live app\r\nNiroj Gautam | nirojgautam.com.np\r\nDecember 2026 | 1 / 2\r\n\r\n\r\nMY PROJECTS\r\nTrack Expenses | Mobile application | in development\r\nBuilt local-first text expense entry with review before saving, editable history, search and spending summaries. Working\r\nstorage and parser flows are separate from receipt and voice previews.\r\nReact Native | Expo | TypeScript | SQLite\r\nScheduler | Full-stack group scheduling\r\nBuilt account and guest workflows, touch/keyboard availability selection, ranked meeting times, organizer confirmation and\r\nan email outbox, using server-side authorization and expiring tokens.\r\nPHP | JavaScript | MySQL | SMTP\r\nNiroj JobFlow | Python automation & local dashboard\r\nCreated a vacancy collection and review dashboard with filters, English/Finnish drafts and explicit batch approval before\r\nemail delivery. SQLite completion records help prevent duplicate applications.\r\nPython | JavaScript | SQLite | PowerShell\r\nOther work | github.com/NirojG\r\nAnyFind (offline desktop search); Fight Hallucination (AI reply checks); TalentMatch/RecruitiFi (team matching demo); FinCare (team\r\nproject); Niro_OS (browser-based AI desktop).\r\nPROFESSIONAL EXPERIENCE & TEAM ACTIVITIES\r\nProject Coordinator & IT helpdesk | Origami Technology, Kathmandu\r\nJuly 2020 - December 2024\r\nProvided hardware/software troubleshooting and technical support. Coordinated mobile-app, e-commerce and\r\ndigital-marketing projects.\r\nCustomer Service Representative | Nordic Business Forum, Helsinki\r\nSeptember 2026\r\nSupported business-event attendees and worked with a diverse service team.\r\nMaria 01 AI Solution Sprint | Team OneMind | September 2026\r\nFirst-place team, working on a voice/chat assistant concept for Rollyy's autonomous charging service.\r\nEDUCATION\r\nInformation Technology - bachelor's studies | January 2025 - present\r\nHaaga-Helia University of Applied Sciences, Helsinki | ICT Infrastructure and Cloud Services\r\nLevel 7 Diploma: Networking Technology Management | May 2015 - June 2016\r\nCornell Institute of Business and Technology, Auckland, New Zealand\r\nLevel 5 Diploma: Information Technology | June 2014 - July 2015\r\nNational Technology Institute, Tauranga, New Zealand\r\nHigh School Diploma (HSEB) | August 2011 - December 2013\r\nCapital College And Research Center, Kathmandu, Nepal\r\nLANGUAGES\r\nEnglish fluent | Nepali native | Hindi fluent\r\nFinnish A2/B1, actively developing\r\nPortfolio: nirojgautam.com.np\r\nDecember 2026 | 2 / 2\r\n",
+  "liveDemos": [
+    {
+      "id": "unify",
+      "name": "Unify",
+      "type": "Web application",
+      "text": "Jobs, community services, and AI for life in Finland. This preview shows the public landing page; open the full project to use the application.",
+      "url": "https://unify.nirojgautam.com.np/",
+      "preview": "/demos/unify-preview/",
+      "icon": "u."
+    },
+    {
+      "id": "maintenance",
+      "name": "Predictive Maintenance",
+      "type": "ML & AI · login required",
+      "text": "An AI assistant connected to machine-failure prediction tools. Application login is required.",
+      "url": "https://exercise-5-web-ml-ai-niroj-104.2.rahtiapp.fi/",
+      "icon": "ML"
+    },
+    {
+      "id": "cutoff",
+      "name": "CutOff Rehearse",
+      "type": "Team application",
+      "text": "A map-based crisis preparedness and infrastructure rehearsal workspace.",
+      "url": "https://cutoff-rehearse.vercel.app/",
+      "icon": "C/"
+    },
+    {
+      "id": "fincare",
+      "name": "FinCare",
+      "type": "Team application",
+      "text": "Explore cancer-care screening and follow-up information across Finland.",
+      "url": "https://fin-care-lyart.vercel.app/",
+      "icon": "F"
+    },
+    {
+      "id": "expenses",
+      "name": "Track Expenses",
+      "type": "Interactive web demo",
+      "text": "Try the local-first expense tracker. Entries stay in this browser; use sample purchases.",
+      "url": "demos/expenses/",
+      "icon": "€"
+    },
+    {
+      "id": "hallucination",
+      "name": "Fight Hallucination",
+      "type": "Interactive web demo",
+      "text": "Try the original reply-checking rules with sample text. No AI provider is called.",
+      "url": "demos/fight-hallucination/",
+      "icon": "FH"
+    },
+    {
+      "id": "niro-os",
+      "name": "Niro_OS",
+      "type": "AI web desktop",
+      "text": "A browser desktop with AI, a terminal, and external API integrations.",
+      "url": "https://niroos.nirojgautam.com.np/",
+      "icon": "N/"
+    },
+    {
+      "id": "anyfind",
+      "name": "AnyFind",
+      "type": "Desktop application preview",
+      "text": "Explore the actual desktop interface using sample filenames. The source includes Windows run and build instructions.",
+      "url": "https://github.com/NirojG/AnyFind-Desktop",
+      "preview": "/previews/anyfind.html",
+      "icon": "AF"
+    },
+    {
+      "id": "talentmatch",
+      "name": "RecruitiFi / TalentMatch",
+      "type": "Team application preview",
+      "text": "See the application interface with fictional demo profiles and browse the team project source.",
+      "url": "https://github.com/Momo-Junction/RecruitiFi",
+      "preview": "/previews/recruitifi.html",
+      "icon": "R/"
+    },
+    {
+      "id": "scheduler",
+      "name": "Scheduler",
+      "type": "Project walkthrough",
+      "text": "Explore group scheduling features, account flows, and implementation details. Public hosting has not been configured.",
+      "url": "https://github.com/NirojG/Scheduler",
+      "preview": "/previews/scheduler.html",
+      "icon": "S/"
+    },
+    {
+      "id": "jobflow",
+      "name": "Niroj JobFlow",
+      "type": "Automation walkthrough",
+      "text": "Explore the job collection and review workflow. It runs locally on Windows with human approval before delivery.",
+      "url": "https://github.com/NirojG/Job-Bot",
+      "preview": "/previews/jobflow.html",
+      "icon": "J/"
+    }
+  ],
+  "projects": [
+    {
+      "id": "unify",
+      "name": "Unify",
+      "category": "software ai systems",
+      "kind": "Web platform",
+      "tagline": "Making life in Finland a little easier.",
+      "description": "Jobs, community services, and an AI assistant brought together in one mobile-friendly application.",
+      "role": "Application development & deployment",
+      "stack": [
+        "JavaScript",
+        "PHP",
+        "MySQL",
+        "LLM APIs"
+      ],
+      "repo": "https://github.com/NirojG/Unify",
+      "live": "https://unify.nirojgautam.com.np/",
+      "diagram": [
+        "Jobs & community",
+        "Accounts & APIs",
+        "AI with source links"
+      ],
+      "problem": "Useful jobs, community posts, and everyday guidance are scattered across different services.",
+      "implementation": "Connected jobs search, community platforms, private messaging, and account workflows. UnifyAI retrieves selected public jobs and community posts with source links; private messages are excluded from AI context.",
+      "decision": "Keep credentials outside the document root, enforce access on the server, and give AI read-only access to selected public records.",
+      "limits": "The repository documents integration tests and live hosting checks. Google sign-in remains in Testing; production email and some authenticated community actions still need live verification. Academic screens use clearly labelled example data.",
+      "evidence": "https://github.com/NirojG/Unify/blob/main/docs/verification.md"
+    },
+    {
+      "id": "maintenance",
+      "name": "Predictive Maintenance",
+      "category": "ai software systems",
+      "kind": "ML & AI software development · team project",
+      "tagline": "Connecting an AI assistant to a real ML model.",
+      "description": "A conversational assistant that collects machine measurements, calls prediction tools, and explains maintenance priorities.",
+      "role": "Agent & MCP development",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "MCP",
+        "Docker",
+        "OpenShift"
+      ],
+      "repo": "https://github.com/MLnAISWDevelopment-SOF019AS3AE-3001/exercise-5-Predictive-Maintenance-AI-Assistant",
+      "live": "https://exercise-5-web-ml-ai-niroj-104.2.rahtiapp.fi",
+      "liveLabel": "Open app · login required",
+      "diagram": [
+        "Machine measurements",
+        "Agent + MCP tools",
+        "ML prediction & priority"
+      ],
+      "problem": "A useful maintenance assistant needs to work from measurements and model results rather than invent a failure probability.",
+      "implementation": "My role is agent and MCP development: collect and validate measurements across turns, call predict_machine_failure and calculate_maintenance_priority, and base responses on their results. Samir B K leads ML/backend development and Dipen Rajbanshi leads frontend development.",
+      "decision": "Separate conversation, tools, and model inference. Ask for missing inputs and report tool/provider failures instead of manufacturing a prediction.",
+      "limits": "Educational team project using the synthetic AI4I dataset. The README records live end-to-end checks; the remaining final-prompt checks await provider quota reset. It does not predict an exact failure time or replace industrial safety decisions.",
+      "evidence": "https://github.com/MLnAISWDevelopment-SOF019AS3AE-3001/exercise-5-Predictive-Maintenance-AI-Assistant#live-verification-on-7-december-2026"
+    },
+    {
+      "id": "cutoff",
+      "name": "CutOff Rehearse",
+      "category": "software systems",
+      "kind": "CASSINI Hackathon · Team NSI",
+      "tagline": "Turning complex crisis data into a usable interface.",
+      "description": "A team application for exploring crisis preparedness, infrastructure resilience, and rehearsal scenarios.",
+      "role": "Frontend & interaction development",
+      "stack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Cesium",
+        "FastAPI"
+      ],
+      "repo": "https://github.com/Team-NSI/Cutoff",
+      "live": "https://cutoff-rehearse.vercel.app/",
+      "diagram": [
+        "Geospatial evidence",
+        "Rehearsal workspace",
+        "Review & response"
+      ],
+      "problem": "Complex maps and infrastructure evidence need an interface that makes the scenario, uncertainties, and next actions understandable.",
+      "implementation": "My published contributions include the crisis response desk, municipality rehearsal interfaces, and mobile panels and touch navigation. The wider geospatial backend and data work are team contributions.",
+      "decision": "Build on existing backend contracts and visibly distinguish hypothetical outages and rehearsals from observed events.",
+      "limits": "Hackathon prototype, not an operational emergency service. Repository reports describe project checks; deployment still depends on private application artifacts. Map and satellite indicators are not proof of damage or reception quality.",
+      "evidence": "https://github.com/Team-NSI/Cutoff/commit/d7b9b04a0ba0f6c3a4467482dad2d992f8e35fd6"
+    },
+    {
+      "id": "expenses",
+      "name": "Track Expenses",
+      "category": "software",
+      "kind": "Mobile application · in development",
+      "tagline": "A quicker way to record everyday spending.",
+      "description": "A local-first expense tracker with natural-language entry, editable history, and spending summaries.",
+      "role": "Mobile application development",
+      "stack": [
+        "React Native",
+        "Expo",
+        "TypeScript",
+        "SQLite"
+      ],
+      "repo": "https://github.com/NirojG/Track-expenses-app/tree/development",
+      "live": "/demos/expenses/",
+      "liveLabel": "Try the web demo",
+      "diagram": [
+        "Type an expense",
+        "Review & save",
+        "Local spending insights"
+      ],
+      "problem": "Recording a purchase should take less effort than navigating a long form.",
+      "implementation": "Parse text purchases into reviewable expense records, store them locally, and provide currency/category summaries, search, editing, deletion, and session undo.",
+      "decision": "Keep the working text-entry flow useful without an account, backend, or paid service. Review parsed values before saving.",
+      "limits": "The development branch contains the current implementation and parser, summary, and storage tests. Receipt scanning and voice input are previews; sync and export are not implemented. Expo template attribution is retained in the repository.",
+      "evidence": "https://github.com/NirojG/Track-expenses-app/blob/development/docs/verification.md"
+    },
+    {
+      "id": "scheduler",
+      "name": "Scheduler",
+      "category": "software systems",
+      "kind": "Full-stack application",
+      "tagline": "Find a time that works for the whole group.",
+      "description": "Group availability selection, a meeting heatmap, ranked times, and organizer-controlled confirmation.",
+      "role": "Full-stack application development",
+      "stack": [
+        "PHP",
+        "MySQL",
+        "JavaScript",
+        "SMTP"
+      ],
+      "repo": "https://github.com/NirojG/Scheduler",
+      "diagram": [
+        "Share meeting",
+        "Collect availability",
+        "Confirm a common time"
+      ],
+      "problem": "Group scheduling needs a shared timezone, clear availability, and a way to confirm a decision.",
+      "implementation": "Built account and guest workflows, keyboard/touch availability selection, ranked full-duration meeting slots, organizer controls, persistent storage, and a durable email outbox.",
+      "decision": "Use server-side authorization and CSRF protection, hashed expiring tokens, and a durable email queue compatible with cPanel hosting.",
+      "limits": "The repository provides an isolated PHP/MySQL HTTP integration runner. Production SMTP delivery needs separate verification. The availability workflow was inspired by LettuceMeet; PHPMailer attribution is retained.",
+      "evidence": "https://github.com/NirojG/Scheduler#development"
+    },
+    {
+      "id": "jobflow",
+      "name": "Niroj JobFlow",
+      "category": "software ai",
+      "kind": "Automation & local dashboard",
+      "tagline": "Less repetitive work. More deliberate applications.",
+      "description": "A Windows job-search dashboard for collecting vacancies, reviewing application drafts, and approving email batches.",
+      "role": "Python automation & workflow development",
+      "stack": [
+        "Python",
+        "SQLite",
+        "JavaScript",
+        "PowerShell"
+      ],
+      "repo": "https://github.com/NirojG/Job-Bot",
+      "diagram": [
+        "Collect & filter jobs",
+        "Review tailored drafts",
+        "Approve delivery"
+      ],
+      "problem": "Finding suitable vacancies and preparing repeated application emails is slow and easy to duplicate.",
+      "implementation": "Source adapters feed a local review queue with filters, saved jobs, English/Finnish drafts, and batch approval. SQLite records completed vacancies to help prevent duplicate applications.",
+      "decision": "Keep a human review step before sending, respect advertised application instructions, and keep personal profiles and credentials outside Git.",
+      "limits": "Source coverage varies and collection is not guaranteed to find every vacancy. Portal applications remain manual. The repository includes regression tests with simulated delivery.",
+      "evidence": "https://github.com/NirojG/Job-Bot#tests"
+    },
+    {
+      "id": "anyfind",
+      "name": "AnyFind",
+      "category": "software systems",
+      "kind": "Desktop application",
+      "tagline": "Find the file you need without a cloud service.",
+      "description": "An offline desktop file finder with filename and extension search, ranked results, and drive or folder scanning.",
+      "role": "Desktop application development",
+      "stack": [
+        "Python",
+        "PySide6",
+        "Windows"
+      ],
+      "repo": "https://github.com/NirojG/AnyFind-Desktop",
+      "image": "assets/projects/anyfind-search.png",
+      "diagram": [
+        "Choose a drive or folder",
+        "Scan file metadata",
+        "Search ranked results"
+      ],
+      "problem": "Finding a file by name should be quick, even when it is spread across different folders or drives.",
+      "implementation": "Built a PySide6 interface with a background scanner and search worker, filename ranking, extension filters, and actions to open files and their containing folders.",
+      "decision": "Keep file metadata local and run scanning outside the UI thread. Reuse an in-memory snapshot while typing.",
+      "limits": "The desktop app and Windows bundle have smoke checks documented in the repository. Whole-drive performance still needs benchmarking; macOS and Linux bundles need separate verification. The preview uses sample filenames.",
+      "evidence": "https://github.com/NirojG/AnyFind-Desktop#implementation-and-verification"
+    },
+    {
+      "id": "hallucination",
+      "name": "Fight Hallucination",
+      "category": "software ai security",
+      "kind": "Chrome extension & AI tooling",
+      "tagline": "Review AI replies before relying on them.",
+      "description": "A browser extension that checks selected AI replies for conflicting values, unconfirmed actions, and possible context loss.",
+      "role": "Extension & review workflow development",
+      "stack": [
+        "JavaScript",
+        "Manifest V3",
+        "Chrome"
+      ],
+      "repo": "https://github.com/NirojG/Fight-AI-hallucinations",
+      "live": "/demos/fight-hallucination/",
+      "liveLabel": "Try the demo",
+      "diagram": [
+        "Select an AI reply",
+        "Check for specific issues",
+        "Prepare a fresh-chat handoff"
+      ],
+      "problem": "Long AI conversations can contain conflicting values or claim that work happened before it has been confirmed.",
+      "implementation": "Built rule-based reply checks and an editable handoff that can be copied into a fresh conversation. The web demo uses the same local inspection modules with sample text.",
+      "decision": "Keep analysis in the browser, show the particular issue found, and let the user review and edit the handoff.",
+      "limits": "The rules flag a bounded set of issues; they do not prove that a reply is factually correct. Full extension capture still needs live checks when provider layouts change.",
+      "evidence": "https://github.com/NirojG/Fight-AI-hallucinations#what-it-checks"
+    },
+    {
+      "id": "talentmatch",
+      "name": "TalentMatch / RecruitiFi",
+      "category": "software ai",
+      "kind": "Team application · demo",
+      "tagline": "Bring skills, projects, and opportunities together.",
+      "description": "A talent and employer matching demo with profiles, project materials, job requirements, and explainable matching views.",
+      "role": "Team application development",
+      "stack": [
+        "React",
+        "TypeScript",
+        "FastAPI",
+        "SQLite"
+      ],
+      "repo": "https://github.com/Momo-Junction/RecruitiFi",
+      "image": "assets/projects/recruitifi-discovery.png",
+      "diagram": [
+        "Create a talent profile",
+        "Add skills and materials",
+        "Explore matching opportunities"
+      ],
+      "problem": "A list of skills alone gives employers little context about what a person has worked on.",
+      "implementation": "The team application combines talent profiles, uploaded materials, employer requirements, and matching views. My public project repository also documents local AI profile analysis and account-scoped workflows.",
+      "decision": "Make profile materials and the basis of a match inspectable, and keep private sharing under the account owner's control.",
+      "limits": "A team demo with synthetic candidates and fictional employers. Matching scores do not establish professional proficiency or make hiring decisions. The screenshot shows fictional demo records.",
+      "evidence": "https://github.com/NirojG/RecruitiFi-"
+    }
+  ],
+  "moreProjects": [
+    {
+      "name": "FinCare",
+      "text": "A team project exploring cancer-care screening and follow-up information across Finland, with an AI interface and source links.",
+      "url": "https://fin-care-lyart.vercel.app/",
+      "repo": "https://github.com/Momo-Junction/FinCare",
+      "tag": "Team project",
+      "category": "software ai",
+      "id": "fincare"
+    },
+    {
+      "name": "Niro_OS",
+      "text": "A browser-based desktop project with an AI assistant, terminal, and external API integrations.",
+      "url": "https://niroos.nirojgautam.com.np",
+      "tag": "AI web desktop",
+      "category": "software ai systems",
+      "id": "niro-os"
+    },
+    {
+      "name": "Information Security",
+      "text": "Authorized security labs and coursework, including Linux, vulnerability analysis, and defensive and offensive security practice.",
+      "url": "https://github.com/NirojG/information-security",
+      "tag": "Cybersecurity",
+      "category": "security systems",
+      "id": "information-security"
+    },
+    {
+      "name": "Python Labs",
+      "text": "Programming exercises and scripts that show my Python foundations and approach to solving problems.",
+      "url": "https://github.com/NirojG/Python-labs",
+      "tag": "Programming",
+      "category": "software",
+      "id": "python-labs"
+    },
+    {
+      "name": "Java OOP",
+      "text": "Java coursework covering object-oriented programming and application structure.",
+      "url": "https://github.com/NirojG/Java-OOP",
+      "tag": "Programming",
+      "category": "software",
+      "id": "java-oop"
+    },
+    {
+      "name": "Unify Jobs collection",
+      "text": "The collection and publishing pipeline behind the jobs available through Unify.",
+      "url": "https://unify.nirojgautam.com.np/jobs/",
+      "tag": "Automation",
+      "category": "software systems",
+      "id": "unify-jobs-collection"
+    }
+  ]
+}

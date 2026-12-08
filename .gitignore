@@ -1,0 +1,11 @@
+# Exact downloaded hosting snapshot: contains private provider configuration.
+/nirojgautam.com.np/
+/backups/
+/.local/
+/artifacts/
+/tmp/
+/niro-os/
+*.log
+.env
+.env.*
+!.env.example

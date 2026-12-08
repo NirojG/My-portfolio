@@ -52,7 +52,7 @@ const copyButton=document.querySelector('.copy-email');
 if(navigator.clipboard&&window.isSecureContext){copyButton.hidden=false;copyButton.addEventListener('click',async()=>{const status=document.querySelector('.copy-status');try{await navigator.clipboard.writeText('gautamniroj28@gmail.com');status.textContent='Email address copied.';}catch{status.textContent='Select the email address above to copy it.';}});}
 
 
-import './chat.js';
+import './chat.js?v=20261208r2';
 
 // User-requested rotating intro, with a static version for reduced-motion preferences.
 const typed=document.querySelector('#typed-role');

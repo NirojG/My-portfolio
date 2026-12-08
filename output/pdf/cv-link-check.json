@@ -1,0 +1,118 @@
+[
+  {
+    "url": "tel:+358413676867",
+    "result": "valid URI scheme; no network request"
+  },
+  {
+    "url": "mailto:gautamniroj28@gmail.com",
+    "result": "valid URI scheme; no network request"
+  },
+  {
+    "url": "https://nirojgautam.com.np",
+    "status": 200,
+    "final_url": "https://nirojgautam.com.np",
+    "result": "reachable"
+  },
+  {
+    "url": "https://github.com/NirojG",
+    "status": 200,
+    "final_url": "https://github.com/NirojG",
+    "result": "reachable"
+  },
+  {
+    "url": "https://fi.linkedin.com/in/nirojgautam",
+    "status": 999,
+    "result": "access restricted"
+  },
+  {
+    "url": "https://github.com/NirojG/Unify",
+    "status": 200,
+    "final_url": "https://github.com/NirojG/Unify",
+    "result": "reachable"
+  },
+  {
+    "url": "https://unify.nirojgautam.com.np/",
+    "status": 200,
+    "final_url": "https://unify.nirojgautam.com.np/",
+    "result": "reachable"
+  },
+  {
+    "url": "https://github.com/MLnAISWDevelopment-SOF019AS3AE-3001/exercise-5-Predictive-Maintenance-AI-Assistant",
+    "status": 200,
+    "final_url": "https://github.com/MLnAISWDevelopment-SOF019AS3AE-3001/exercise-5-Predictive-Maintenance-AI-Assistant",
+    "result": "reachable"
+  },
+  {
+    "url": "https://exercise-5-web-ml-ai-niroj-104.2.rahtiapp.fi/",
+    "status": 200,
+    "final_url": "https://exercise-5-web-ml-ai-niroj-104.2.rahtiapp.fi/login",
+    "result": "reachable",
+    "note": "login-required application; public landing checked only"
+  },
+  {
+    "url": "https://github.com/Team-NSI/Cutoff",
+    "status": 200,
+    "final_url": "https://github.com/Team-NSI/Cutoff",
+    "result": "reachable"
+  },
+  {
+    "url": "https://cutoff-rehearse.vercel.app/",
+    "status": 200,
+    "final_url": "https://cutoff-rehearse.vercel.app/",
+    "result": "reachable"
+  },
+  {
+    "url": "https://nirojgautam.com.np/",
+    "status": 200,
+    "final_url": "https://nirojgautam.com.np/",
+    "result": "reachable"
+  },
+  {
+    "url": "https://github.com/NirojG/Track-expenses-app/tree/development",
+    "status": 200,
+    "final_url": "https://github.com/NirojG/Track-expenses-app/tree/development",
+    "result": "reachable"
+  },
+  {
+    "url": "https://github.com/NirojG/Scheduler",
+    "status": 200,
+    "final_url": "https://github.com/NirojG/Scheduler",
+    "result": "reachable"
+  },
+  {
+    "url": "https://github.com/NirojG/Job-Bot",
+    "status": 200,
+    "final_url": "https://github.com/NirojG/Job-Bot",
+    "result": "reachable"
+  },
+  {
+    "url": "https://github.com/NirojG/AnyFind-Desktop",
+    "status": 200,
+    "final_url": "https://github.com/NirojG/AnyFind-Desktop",
+    "result": "reachable"
+  },
+  {
+    "url": "https://github.com/NirojG/Fight-AI-hallucinations",
+    "status": 200,
+    "final_url": "https://github.com/NirojG/Fight-AI-hallucinations",
+    "result": "reachable"
+  },
+  {
+    "url": "https://github.com/Momo-Junction/RecruitiFi",
+    "status": 200,
+    "final_url": "https://github.com/Momo-Junction/RecruitiFi",
+    "result": "reachable"
+  },
+  {
+    "url": "https://fin-care-lyart.vercel.app/",
+    "status": 200,
+    "final_url": "https://fin-care-lyart.vercel.app/",
+    "result": "reachable"
+  },
+  {
+    "url": "https://niroos.nirojgautam.com.np",
+    "status": 200,
+    "final_url": "https://niroos.nirojgautam.com.np",
+    "result": "reachable"
+  }
+]

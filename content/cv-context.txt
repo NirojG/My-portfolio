@@ -1,0 +1,83 @@
+NIROJ GAUTAM
+SOFTWARE DEVELOPMENT | ML & AI SOFTWARE DEVELOPMENT
+ICT INFRASTRUCTURE | CYBERSECURITY
+Helsinki, Finland | +358 41 367 6867
+gautamniroj28@gmail.com
+nirojgautam.com.np | GitHub: NirojG | LinkedIn: nirojgautam
+PROFILE
+I develop web and mobile applications, connect AI agents to tools and model APIs, and work with the infrastructure that
+supports them. My background includes IT support and project coordination, alongside current Information Technology
+studies at Haaga-Helia. I practise network security, system hardening and vulnerability assessment in authorized labs, and
+am developing these skills further as AI changes security work. Open to software development, ML/AI, ICT infrastructure
+and cybersecurity opportunities.
+TECHNICAL SKILLS
+Software: Python, JavaScript, TypeScript, React, React Native, PHP, Java, HTML/CSS and SQL.
+AI & ML applications: LLM API integration, agent workflows, MCP tools, FastAPI; MLflow and Kubeflow coursework.
+Infrastructure: Linux, AWS, Docker, OpenShift/CSC Rahti, cPanel, WHM, Bash and PowerShell.
+Cybersecurity: Kali Linux, network security, system hardening and vulnerability assessment; defensive and offensive
+practice in authorized labs.
+Data: MySQL, SQLite, relational databases and SQL Server Management Studio (SSMS).
+Engineering workflow: Git/GitHub, API integration, input validation, testing, troubleshooting and deployment
+documentation.
+MY PROJECTS
+Unify | Application development & deployment
+Built and deployed a mobile-friendly platform combining jobs, community services, accounts and private messaging.
+Implemented an AI assistant that retrieves selected public jobs and community posts with source links, while keeping
+private messages outside AI context.
+JavaScript | PHP | MySQL | LLM APIs | unify.nirojgautam.com.np
+Predictive Maintenance AI Assistant | Agent & MCP development | team project
+Implemented the AI agent and MCP integration in an end-to-end predictive-maintenance system. The team pipeline spans
+Gradient Boosting model training, MLflow/Kubeflow experiments, FastAPI inference and deployment on CSC
+Rahti/OpenShift. I built multi-turn measurement collection, input validation, model-tool calls and maintenance-priority
+explanations from model results, working with ML/backend and frontend teammates. The synthetic AI4I dataset is used for
+educational purposes.
+Python | scikit-learn | MLflow | Kubeflow | FastAPI | MCP | Docker | OpenShift / CSC Rahti | Open app (login required)
+CutOff Rehearse | Frontend & interaction development | Team NSI
+Built crisis-response desk and municipality rehearsal screens, and improved mobile panels and touch navigation for a
+CASSINI Hackathon project. Connected frontend workflows to the team's geospatial backend and made hypothetical
+scenarios visibly distinct from observed events.
+React | TypeScript | Vite | Cesium | FastAPI integration | Open live app
+Niroj Gautam | nirojgautam.com.np
+December 2026 | 1 / 2
+
+
+MY PROJECTS
+Track Expenses | Mobile application | in development
+Built local-first text expense entry with review before saving, editable history, search and spending summaries. Working
+storage and parser flows are separate from receipt and voice previews.
+React Native | Expo | TypeScript | SQLite
+Scheduler | Full-stack group scheduling
+Built account and guest workflows, touch/keyboard availability selection, ranked meeting times, organizer confirmation and
+an email outbox, using server-side authorization and expiring tokens.
+PHP | JavaScript | MySQL | SMTP
+Niroj JobFlow | Python automation & local dashboard
+Created a vacancy collection and review dashboard with filters, English/Finnish drafts and explicit batch approval before
+email delivery. SQLite completion records help prevent duplicate applications.
+Python | JavaScript | SQLite | PowerShell
+Other work | github.com/NirojG
+AnyFind (offline desktop search); Fight Hallucination (AI reply checks); TalentMatch/RecruitiFi (team matching demo); FinCare (team
+project); Niro_OS (browser-based AI desktop).
+PROFESSIONAL EXPERIENCE & TEAM ACTIVITIES
+Project Coordinator & IT helpdesk | Origami Technology, Kathmandu
+July 2020 - December 2024
+Provided hardware/software troubleshooting and technical support. Coordinated mobile-app, e-commerce and
+digital-marketing projects.
+Customer Service Representative | Nordic Business Forum, Helsinki
+September 2026
+Supported business-event attendees and worked with a diverse service team.
+Maria 01 AI Solution Sprint | Team OneMind | September 2026
+First-place team, working on a voice/chat assistant concept for Rollyy's autonomous charging service.
+EDUCATION
+Information Technology - bachelor's studies | January 2025 - present
+Haaga-Helia University of Applied Sciences, Helsinki | ICT Infrastructure and Cloud Services
+Level 7 Diploma: Networking Technology Management | May 2015 - June 2016
+Cornell Institute of Business and Technology, Auckland, New Zealand
+Level 5 Diploma: Information Technology | June 2014 - July 2015
+National Technology Institute, Tauranga, New Zealand
+High School Diploma (HSEB) | August 2011 - December 2013
+Capital College And Research Center, Kathmandu, Nepal
+LANGUAGES
+English fluent | Nepali native | Hindi fluent
+Finnish A2/B1, actively developing
+Portfolio: nirojgautam.com.np
+December 2026 | 2 / 2
